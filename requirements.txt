@@ -1,0 +1,21 @@
+# Telegram Bot
+python-telegram-bot>=20.0
+
+# ShazamIO for music recognition
+shazamio>=0.8.1
+
+# Audio processing
+pydub>=0.25.1
+
+# Async support
+aiohttp>=3.8.0
+
+# File handling
+python-dotenv>=1.0.0
+
+# Logging
+colorlog>=6.7.0
+
+# Utils
+requests>=2.31.0
+asyncio-throttle>=1.0.2
